@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classical Practice Test - Day 2</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Arial,sans-serif;max-width:760px;margin:0 auto;padding:20px 16px 90px;color:#222;line-height:1.5}
+h1{text-align:center;margin-bottom:4px}
+.meta{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+.meta input{padding:6px 8px;font-size:15px;border:1px solid #aaa;border-radius:6px}
+.passage{background:#f4f6f8;border:1px solid #bbb;border-radius:8px;padding:6px 16px;margin:22px 0 8px}
+.q{margin:18px 0;padding:10px 14px;border:1px solid #e0e0e0;border-radius:8px}
+.q.done{border-color:#4a9;background:#f3fbf7}
+.opt{display:block;padding:7px 10px;margin:4px 0;border-radius:6px;cursor:pointer;font-size:16px}
+.opt:hover{background:#eef3ff}
+.opt input{width:20px;height:20px;vertical-align:middle;margin-right:6px;cursor:pointer}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #ccc;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:center}
+button{font-size:15px;padding:8px 16px;border-radius:6px;border:1px solid #2a6;background:#2a6;color:#fff;cursor:pointer}
+.q.right{border-color:#2a6;background:#eefaf3}
+.q.wrong{border-color:#c44;background:#fdf1f1}
+.opt.right{background:#c9f0d9;font-weight:600}
+.opt.wrong{background:#f8d0d0;text-decoration:line-through}
+.fb{margin:8px 0 2px;font-size:14px;color:#333}
+#result{display:none;text-align:center;font-size:20px;font-weight:700;padding:14px;margin:16px 0;border-radius:10px;background:#eef3ff;border:2px solid #7a9be0}
+button:disabled{opacity:.5;cursor:default}
+button.sec{background:#fff;color:#444;border-color:#999}
+</style></head><body>
+<h1>Classical Schools Practice Test - Day 2</h1>
+<div class="meta">
+<label>Name: <input id="name" type="text" value=""></label>
+<label>Date: <input id="date" type="date" value=""></label>
+</div>
+<div id="result"></div>
+<p>Reading and Math, 20 questions. Tick the box for the best answer. Only one answer per question.</p>
+<div class="q" id="q1"><p><b>1.</b> What is the value of 8 + 6 × (9 − 4) ÷ 3 − 2?</p><label class="opt"><input type="checkbox" name="q1" value="A"> <b>A.</b> 26</label><label class="opt"><input type="checkbox" name="q1" value="B"> <b>B.</b> 14</label><label class="opt"><input type="checkbox" name="q1" value="C"> <b>C.</b> 12</label><label class="opt"><input type="checkbox" name="q1" value="D"> <b>D.</b> 16</label></div>
+<div class="q" id="q2"><p><b>2.</b> The scientist&#x27;s explanation was so lucid that even the youngest students understood it. What does lucid mean?</p><label class="opt"><input type="checkbox" name="q2" value="A"> <b>A.</b> loud</label><label class="opt"><input type="checkbox" name="q2" value="B"> <b>B.</b> clear</label><label class="opt"><input type="checkbox" name="q2" value="C"> <b>C.</b> long</label><label class="opt"><input type="checkbox" name="q2" value="D"> <b>D.</b> confusing</label></div>
+<div class="passage"><h3>Passage A: Reversing a River</h3><p>For many years, the Chicago River flowed into Lake Michigan, carrying the city&#x27;s waste with it. Because the lake was also the source of Chicago&#x27;s drinking water, many residents became sick with diseases such as cholera and typhoid. City leaders searched for a solution. In 1900, engineers finished a huge canal that reversed the river&#x27;s direction, sending its water away from the lake and toward the Mississippi River system. The project was one of the largest earthmoving efforts of its time. Although it protected Chicago&#x27;s drinking water, towns downstream objected to receiving the city&#x27;s waste. Even so, the reversal is still regarded as a remarkable feat of engineering.</p></div>
+<div class="q" id="q3"><p><b>3.</b> Why did Chicago&#x27;s leaders reverse the flow of the river?</p><label class="opt"><input type="checkbox" name="q3" value="A"> <b>A.</b> To protect the lake that supplied drinking water</label><label class="opt"><input type="checkbox" name="q3" value="B"> <b>B.</b> To make the river longer</label><label class="opt"><input type="checkbox" name="q3" value="C"> <b>C.</b> To create new land for building</label><label class="opt"><input type="checkbox" name="q3" value="D"> <b>D.</b> To help ships reach the Mississippi River</label></div>
+<div class="q" id="q4"><p><b>4.</b> In the last sentence of Passage A, the word feat means</p><label class="opt"><input type="checkbox" name="q4" value="A"> <b>A.</b> a problem</label><label class="opt"><input type="checkbox" name="q4" value="B"> <b>B.</b> a mistake</label><label class="opt"><input type="checkbox" name="q4" value="C"> <b>C.</b> an impressive achievement</label><label class="opt"><input type="checkbox" name="q4" value="D"> <b>D.</b> a foot measurement</label></div>
+<div class="q" id="q5"><p><b>5.</b> Which detail from Passage A shows a downside of the reversal?</p><label class="opt"><input type="checkbox" name="q5" value="A"> <b>A.</b> Engineers finished a huge canal in 1900.</label><label class="opt"><input type="checkbox" name="q5" value="B"> <b>B.</b> Residents became sick with cholera and typhoid.</label><label class="opt"><input type="checkbox" name="q5" value="C"> <b>C.</b> Towns downstream objected to receiving the city&#x27;s waste.</label><label class="opt"><input type="checkbox" name="q5" value="D"> <b>D.</b> The project was one of the largest earthmoving efforts of its time.</label></div>
+<div class="q" id="q6"><p><b>6.</b> What is the author&#x27;s main purpose in writing Passage A?</p><label class="opt"><input type="checkbox" name="q6" value="A"> <b>A.</b> To entertain readers with a funny story</label><label class="opt"><input type="checkbox" name="q6" value="B"> <b>B.</b> To persuade readers to move to Chicago</label><label class="opt"><input type="checkbox" name="q6" value="C"> <b>C.</b> To warn readers about drinking lake water</label><label class="opt"><input type="checkbox" name="q6" value="D"> <b>D.</b> To inform readers about a historic engineering project</label></div>
+<div class="q" id="q7"><p><b>7.</b> A box measures 5 cm long, 4 cm wide, and 3 cm high. If the height is doubled and the other measurements stay the same, what is the new volume?</p><label class="opt"><input type="checkbox" name="q7" value="A"> <b>A.</b> 90 cubic cm</label><label class="opt"><input type="checkbox" name="q7" value="B"> <b>B.</b> 240 cubic cm</label><label class="opt"><input type="checkbox" name="q7" value="C"> <b>C.</b> 60 cubic cm</label><label class="opt"><input type="checkbox" name="q7" value="D"> <b>D.</b> 120 cubic cm</label></div>
+<div class="q" id="q8"><p><b>8.</b> The mean of Jo&#x27;s five test scores is 86. Four of the scores are 80, 90, 78, and 88. What is the fifth score?</p><label class="opt"><input type="checkbox" name="q8" value="A"> <b>A.</b> 84</label><label class="opt"><input type="checkbox" name="q8" value="B"> <b>B.</b> 94</label><label class="opt"><input type="checkbox" name="q8" value="C"> <b>C.</b> 90</label><label class="opt"><input type="checkbox" name="q8" value="D"> <b>D.</b> 92</label></div>
+<div class="q" id="q9"><p><b>9.</b> Nora poured 3/4 of a liter of juice into a jug. She drank 2/3 of the juice in the jug. How many liters of juice did she drink?</p><label class="opt"><input type="checkbox" name="q9" value="A"> <b>A.</b> 9/8 liters</label><label class="opt"><input type="checkbox" name="q9" value="B"> <b>B.</b> 5/12 liter</label><label class="opt"><input type="checkbox" name="q9" value="C"> <b>C.</b> 1/2 liter</label><label class="opt"><input type="checkbox" name="q9" value="D"> <b>D.</b> 6/7 liter</label></div>
+<div class="passage"><h3>Passage B: The Kite</h3><p>The kite tugs hard against my hand,<br>As if it longs to leave the land.<br>I loosen the string a little more;<br>It dances higher, then starts to soar.<br>My hands feel empty, light, and bare—<br>My heart is climbing through the air.</p></div>
+<div class="q" id="q10"><p><b>10.</b> Which line from Passage B is an example of personification?</p><label class="opt"><input type="checkbox" name="q10" value="A"> <b>A.</b> My heart is climbing through the air.</label><label class="opt"><input type="checkbox" name="q10" value="B"> <b>B.</b> My hands feel empty, light, and bare—</label><label class="opt"><input type="checkbox" name="q10" value="C"> <b>C.</b> I loosen the string a little more;</label><label class="opt"><input type="checkbox" name="q10" value="D"> <b>D.</b> As if it longs to leave the land.</label></div>
+<div class="q" id="q11"><p><b>11.</b> In the last two lines of Passage B, &quot;My heart is climbing through the air&quot; suggests that the speaker feels</p><label class="opt"><input type="checkbox" name="q11" value="A"> <b>A.</b> angry at the kite</label><label class="opt"><input type="checkbox" name="q11" value="B"> <b>B.</b> joyful and uplifted</label><label class="opt"><input type="checkbox" name="q11" value="C"> <b>C.</b> tired of the game</label><label class="opt"><input type="checkbox" name="q11" value="D"> <b>D.</b> afraid of heights</label></div>
+<div class="q" id="q12"><p><b>12.</b> What is the rhyme pattern of Passage B?</p><label class="opt"><input type="checkbox" name="q12" value="A"> <b>A.</b> Pairs of lines rhyme (aabbcc)</label><label class="opt"><input type="checkbox" name="q12" value="B"> <b>B.</b> Only the last two lines rhyme</label><label class="opt"><input type="checkbox" name="q12" value="C"> <b>C.</b> Every other line rhymes (abab)</label><label class="opt"><input type="checkbox" name="q12" value="D"> <b>D.</b> No lines rhyme</label></div>
+<div class="q" id="q13"><p><b>13.</b> One light blinks every 6 seconds and another blinks every 8 seconds. They blink together at the start. After how many seconds will they next blink together?</p><label class="opt"><input type="checkbox" name="q13" value="A"> <b>A.</b> 14</label><label class="opt"><input type="checkbox" name="q13" value="B"> <b>B.</b> 48</label><label class="opt"><input type="checkbox" name="q13" value="C"> <b>C.</b> 12</label><label class="opt"><input type="checkbox" name="q13" value="D"> <b>D.</b> 24</label></div>
+<div class="q" id="q14"><p><b>14.</b> A bag has 56 marbles. The ratio of red marbles to blue marbles is 3 : 4. How many more blue marbles than red marbles are in the bag?</p><label class="opt"><input type="checkbox" name="q14" value="A"> <b>A.</b> 4</label><label class="opt"><input type="checkbox" name="q14" value="B"> <b>B.</b> 8</label><label class="opt"><input type="checkbox" name="q14" value="C"> <b>C.</b> 24</label><label class="opt"><input type="checkbox" name="q14" value="D"> <b>D.</b> 12</label></div>
+<div class="q" id="q15"><p><b>15.</b> The Greek root chron means &quot;time.&quot; Which word means a record of events in the order they happened?</p><label class="opt"><input type="checkbox" name="q15" value="A"> <b>A.</b> thermometer</label><label class="opt"><input type="checkbox" name="q15" value="B"> <b>B.</b> chronicle</label><label class="opt"><input type="checkbox" name="q15" value="C"> <b>C.</b> synchronize</label><label class="opt"><input type="checkbox" name="q15" value="D"> <b>D.</b> photograph</label></div>
+<div class="q" id="q16"><p><b>16.</b> Two angles of a triangle measure 48° and 67°. What is the measure of the third angle?</p><label class="opt"><input type="checkbox" name="q16" value="A"> <b>A.</b> 55°</label><label class="opt"><input type="checkbox" name="q16" value="B"> <b>B.</b> 65°</label><label class="opt"><input type="checkbox" name="q16" value="C"> <b>C.</b> 75°</label><label class="opt"><input type="checkbox" name="q16" value="D"> <b>D.</b> 115°</label></div>
+<div class="q" id="q17"><p><b>17.</b> Which list is in order from least to greatest?</p><label class="opt"><input type="checkbox" name="q17" value="A"> <b>A.</b> 1/2, 0.4, 0.55, 3/5</label><label class="opt"><input type="checkbox" name="q17" value="B"> <b>B.</b> 0.4, 1/2, 0.55, 3/5</label><label class="opt"><input type="checkbox" name="q17" value="C"> <b>C.</b> 3/5, 0.55, 1/2, 0.4</label><label class="opt"><input type="checkbox" name="q17" value="D"> <b>D.</b> 0.4, 0.55, 1/2, 3/5</label></div>
+<div class="q" id="q18"><p><b>18.</b> Dana checked the clock for the third time in five minutes. She tapped her pencil on the desk and stared at the classroom door. &quot;Just five more minutes,&quot; she whispered. How is Dana most likely feeling?</p><label class="opt"><input type="checkbox" name="q18" value="A"> <b>A.</b> impatient</label><label class="opt"><input type="checkbox" name="q18" value="B"> <b>B.</b> sleepy</label><label class="opt"><input type="checkbox" name="q18" value="C"> <b>C.</b> proud</label><label class="opt"><input type="checkbox" name="q18" value="D"> <b>D.</b> frightened</label></div>
+<div class="q" id="q19"><p><b>19.</b> A printer prints 45 pages in 3 minutes. At the same rate, how many minutes will it take to print 225 pages?</p><label class="opt"><input type="checkbox" name="q19" value="A"> <b>A.</b> 5</label><label class="opt"><input type="checkbox" name="q19" value="B"> <b>B.</b> 15</label><label class="opt"><input type="checkbox" name="q19" value="C"> <b>C.</b> 10</label><label class="opt"><input type="checkbox" name="q19" value="D"> <b>D.</b> 20</label></div>
+<div class="q" id="q20"><p><b>20.</b> A pattern of tiles has 3 tiles in Figure 1, 5 tiles in Figure 2, and 7 tiles in Figure 3. If the pattern continues, how many tiles are in Figure 10?</p><label class="opt"><input type="checkbox" name="q20" value="A"> <b>A.</b> 21</label><label class="opt"><input type="checkbox" name="q20" value="B"> <b>B.</b> 19</label><label class="opt"><input type="checkbox" name="q20" value="C"> <b>C.</b> 20</label><label class="opt"><input type="checkbox" name="q20" value="D"> <b>D.</b> 23</label></div>
+<div class="bar">
+<span id="count">0 of 20 answered</span>
+<button id="submit" disabled title="Answer all questions to enable">Submit &amp; check answers</button>
+<button id="save" class="sec">Save page</button>
+<button id="clear" class="sec">Retake / clear</button>
+</div>
+<script>
+(function(){
+var KEY="viaan-day-2", boxes=[].slice.call(document.querySelectorAll("input[type=checkbox]"));
+var name=document.getElementById("name"), date=document.getElementById("date"), submitted=false;
+var KEYDATA="eyIxIjogeyJhIjogIkQiLCAidCI6ICIxNiIsICJlIjogIlBhcmVudGhlc2VzIGZpcnN0OiA5IC0gNCA9IDUuIFRoZW4gNiB4IDUgPSAzMCwgMzAgLyAzID0gMTAuIEZpbmFsbHkgOCArIDEwIC0gMiA9IDE2LiJ9LCAiMiI6IHsiYSI6ICJCIiwgInQiOiAiY2xlYXIiLCAiZSI6ICJTdHVkZW50cyB1bmRlcnN0b29kIGl0IGVhc2lseSwgc28gbHVjaWQgbWVhbnMgY2xlYXIuIn0sICIzIjogeyJhIjogIkEiLCAidCI6ICJUbyBwcm90ZWN0IHRoZSBsYWtlIHRoYXQgc3VwcGxpZWQgZHJpbmtpbmcgd2F0ZXIiLCAiZSI6ICJXYXN0ZSBmbG93aW5nIGludG8gdGhlIGxha2Ugd2FzIG1ha2luZyByZXNpZGVudHMgc2ljaywgc28gdGhlIHdhdGVyIHdhcyBzZW50IGF3YXkgZnJvbSB0aGUgbGFrZS4ifSwgIjQiOiB7ImEiOiAiQyIsICJ0IjogImFuIGltcHJlc3NpdmUgYWNoaWV2ZW1lbnQiLCAiZSI6ICJBIHJlbWFya2FibGUgZmVhdCBvZiBlbmdpbmVlcmluZyBpcyBhbiBpbXByZXNzaXZlIGFjaGlldmVtZW50LiJ9LCAiNSI6IHsiYSI6ICJDIiwgInQiOiAiVG93bnMgZG93bnN0cmVhbSBvYmplY3RlZCB0byByZWNlaXZpbmcgdGhlIGNpdHkncyB3YXN0ZS4iLCAiZSI6ICJEb3duc3RyZWFtIHRvd25zIHJlY2VpdmVkIENoaWNhZ28ncyB3YXN0ZSwgd2hpY2ggaXMgdGhlIGRvd25zaWRlLiJ9LCAiNiI6IHsiYSI6ICJEIiwgInQiOiAiVG8gaW5mb3JtIHJlYWRlcnMgYWJvdXQgYSBoaXN0b3JpYyBlbmdpbmVlcmluZyBwcm9qZWN0IiwgImUiOiAiVGhlIHBhc3NhZ2UgZ2l2ZXMgZmFjdHMgYWJvdXQgd2hhdCBoYXBwZW5lZCBhbmQgd2h5LiJ9LCAiNyI6IHsiYSI6ICJEIiwgInQiOiAiMTIwIGN1YmljIGNtIiwgImUiOiAiTmV3IGhlaWdodCA9IDYgY20sIHNvIHZvbHVtZSA9IDUgeCA0IHggNiA9IDEyMCBjdWJpYyBjbS4ifSwgIjgiOiB7ImEiOiAiQiIsICJ0IjogIjk0IiwgImUiOiAiVG90YWwgbmVlZGVkID0gNSB4IDg2ID0gNDMwLiBUaGUgZm91ciBrbm93biBzY29yZXMgYWRkIHRvIDMzNiwgc28gdGhlIGZpZnRoIGlzIDQzMCAtIDMzNiA9IDk0LiJ9LCAiOSI6IHsiYSI6ICJDIiwgInQiOiAiMS8yIGxpdGVyIiwgImUiOiAiMi8zIHggMy80ID0gNi8xMiA9IDEvMiBsaXRlci4ifSwgIjEwIjogeyJhIjogIkQiLCAidCI6ICJBcyBpZiBpdCBsb25ncyB0byBsZWF2ZSB0aGUgbGFuZC4iLCAiZSI6ICJBIGtpdGUgY2Fubm90IGxpdGVyYWxseSBsb25nIGZvciBzb21ldGhpbmc7IGdpdmluZyBpdCBhIGh1bWFuIGZlZWxpbmcgaXMgcGVyc29uaWZpY2F0aW9uLiJ9LCAiMTEiOiB7ImEiOiAiQiIsICJ0IjogImpveWZ1bCBhbmQgdXBsaWZ0ZWQiLCAiZSI6ICJUaGUgaGVhcnQgY2xpbWJpbmcgd2l0aCB0aGUga2l0ZSBzaG93cyBqb3kgYW5kIGEgZmVlbGluZyBvZiBmcmVlZG9tLiJ9LCAiMTIiOiB7ImEiOiAiQSIsICJ0IjogIlBhaXJzIG9mIGxpbmVzIHJoeW1lIChhYWJiY2MpIiwgImUiOiAibGFuZC9oYW5kLCBtb3JlL3NvYXIsIGJhcmUvYWlyOiBlYWNoIHBhaXIgb2YgbGluZXMgcmh5bWVzLiJ9LCAiMTMiOiB7ImEiOiAiRCIsICJ0IjogIjI0IiwgImUiOiAiVGhlIGxlYXN0IGNvbW1vbiBtdWx0aXBsZSBvZiA2IGFuZCA4IGlzIDI0LiJ9LCAiMTQiOiB7ImEiOiAiQiIsICJ0IjogIjgiLCAiZSI6ICIzICsgNCA9IDcgcGFydHM7IDU2IC8gNyA9IDggcGVyIHBhcnQuIFJlZCA9IDI0LCBibHVlID0gMzIsIGRpZmZlcmVuY2UgPSA4LiJ9LCAiMTUiOiB7ImEiOiAiQiIsICJ0IjogImNocm9uaWNsZSIsICJlIjogIkEgY2hyb25pY2xlIHJlY29yZHMgZXZlbnRzIGluIHRpbWUgb3JkZXIuIn0sICIxNiI6IHsiYSI6ICJCIiwgInQiOiAiNjVcdTAwYjAiLCAiZSI6ICJBbmdsZXMgaW4gYSB0cmlhbmdsZSBzdW0gdG8gMTgwLiA0OCArIDY3ID0gMTE1LCBhbmQgMTgwIC0gMTE1ID0gNjUuIn0sICIxNyI6IHsiYSI6ICJCIiwgInQiOiAiMC40LCAxLzIsIDAuNTUsIDMvNSIsICJlIjogIkFzIGRlY2ltYWxzOiAwLjQsIDAuNSwgMC41NSwgMC42LiJ9LCAiMTgiOiB7ImEiOiAiQSIsICJ0IjogImltcGF0aWVudCIsICJlIjogIlJlcGVhdGVkIGNsb2NrLWNoZWNraW5nIGFuZCB0YXBwaW5nIHNob3cgc2hlIHdhbnRzIHRoZSB0aW1lIHRvIHBhc3M6IGltcGF0aWVudC4ifSwgIjE5IjogeyJhIjogIkIiLCAidCI6ICIxNSIsICJlIjogIjQ1IC8gMyA9IDE1IHBhZ2VzIHBlciBtaW51dGUsIHNvIDIyNSAvIDE1ID0gMTUgbWludXRlcy4ifSwgIjIwIjogeyJhIjogIkEiLCAidCI6ICIyMSIsICJlIjogIkVhY2ggZmlndXJlIGFkZHMgMiB0aWxlczogdGhlIHJ1bGUgaXMgMiB4IGZpZ3VyZSBudW1iZXIgKyAxLiBGaWd1cmUgMTA6IDIgeCAxMCArIDEgPSAyMS4ifX0=";
+function update(){
+  var done=0;
+  [].forEach.call(document.querySelectorAll(".q"),function(q){
+    var on=q.querySelector("input:checked"); q.classList.toggle("done",!!on); if(on)done++;
+  });
+  document.getElementById("count").textContent=done+" of 20 answered";
+  document.getElementById("submit").disabled=submitted||done<20;
+}
+function state(){
+  var a={}; boxes.forEach(function(b){ if(b.checked) a[b.name]=b.value; });
+  return {name:name.value,date:date.value,answers:a,submitted:submitted};
+}
+function persist(){ try{localStorage.setItem(KEY,JSON.stringify(state()));}catch(e){} update(); }
+function apply(s){
+  name.value=s.name||""; date.value=s.date||"";
+  boxes.forEach(function(b){ b.checked=(s.answers||{})[b.name]===b.value; });
+  submitted=!!s.submitted;
+  if(submitted) evaluate(); else resetResults();
+  update();
+}
+function resetResults(){
+  [].forEach.call(document.querySelectorAll(".q"),function(q){ q.classList.remove("right","wrong"); var f=q.querySelector(".fb"); if(f) f.remove(); });
+  [].forEach.call(document.querySelectorAll(".opt"),function(o){ o.classList.remove("right","wrong"); });
+  boxes.forEach(function(b){ b.disabled=false; });
+  document.getElementById("result").style.display="none";
+}
+function evaluate(){
+  var bytes=Uint8Array.from(atob(KEYDATA),function(c){return c.charCodeAt(0);});
+  var key=JSON.parse(new TextDecoder().decode(bytes)), score=0, total=Object.keys(key).length;
+  resetResults();
+  Object.keys(key).forEach(function(n){
+    var q=document.getElementById("q"+n), picked=q.querySelector("input:checked"), k=key[n], ok=picked&&picked.value===k.a;
+    if(ok) score++;
+    q.classList.add(ok?"right":"wrong");
+    [].forEach.call(q.querySelectorAll("input"),function(b){
+      if(b.value===k.a) b.parentNode.classList.add("right");
+      else if(b===picked) b.parentNode.classList.add("wrong");
+    });
+    var f=document.createElement("div"); f.className="fb";
+    f.textContent=(ok?"Correct. ":(picked?"Not quite. ":"Not answered. "))+"Answer: "+k.a+". "+k.t+" — "+k.e;
+    q.appendChild(f);
+  });
+  boxes.forEach(function(b){ b.disabled=true; });
+  var r=document.getElementById("result");
+  r.style.display="block";
+  r.textContent="Score: "+score+" / "+total+" ("+Math.round(100*score/total)+"%)";
+  document.getElementById("submit").disabled=true;
+}
+document.getElementById("submit").onclick=function(){
+  if(document.getElementById("submit").disabled) return;
+  submitted=true; evaluate(); persist(); window.scrollTo(0,0);
+};
+boxes.forEach(function(b){
+  b.addEventListener("change",function(){
+    if(b.checked) boxes.forEach(function(o){ if(o!==b && o.name===b.name) o.checked=false; });
+    persist();
+  });
+});
+name.addEventListener("input",persist); date.addEventListener("change",persist);
+// Prefer answers saved inside a downloaded copy of the page; else restore from the browser.
+var baked=document.body.getAttribute("data-saved");
+if(baked){ apply(JSON.parse(baked)); }
+else { try{ var s=localStorage.getItem(KEY); if(s) apply(JSON.parse(s)); }catch(e){} }
+if(!date.value){ date.valueAsDate=new Date(); }
+document.getElementById("clear").onclick=function(){
+  if(confirm("Clear all answers and start over?")){ apply({}); persist(); }
+};
+document.getElementById("save").onclick=function(){
+  var s=state(), prev=document.body.getAttribute("data-saved");
+  document.body.setAttribute("data-saved",JSON.stringify(s));
+  var out="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
+  if(prev===null) document.body.removeAttribute("data-saved"); else document.body.setAttribute("data-saved",prev);
+  var who=(s.name||"Viaan").replace(/[^A-Za-z0-9_-]+/g,"_");
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([out],{type:"text/html"}));
+  a.download="Day2_"+who+"_answers.html";
+  document.body.appendChild(a); a.click(); a.remove();
+};
+// Browsers can restore ticked boxes on reload/back without firing change events, so re-sync.
+window.addEventListener("load",update);
+window.addEventListener("pageshow",update);
+document.addEventListener("change",update);
+document.addEventListener("click",function(){ setTimeout(update,0); });
+setInterval(update,1000);
+update();
+})();
+</script></body></html>
