@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classical Practice Test - Day 3</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Arial,sans-serif;max-width:760px;margin:0 auto;padding:20px 16px 90px;color:#222;line-height:1.5}
+h1{text-align:center;margin-bottom:4px}
+.meta{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+.meta input{padding:6px 8px;font-size:15px;border:1px solid #aaa;border-radius:6px}
+.passage{background:#f4f6f8;border:1px solid #bbb;border-radius:8px;padding:6px 16px;margin:22px 0 8px}
+.q{margin:18px 0;padding:10px 14px;border:1px solid #e0e0e0;border-radius:8px}
+.q.done{border-color:#4a9;background:#f3fbf7}
+.opt{display:block;padding:7px 10px;margin:4px 0;border-radius:6px;cursor:pointer;font-size:16px}
+.opt:hover{background:#eef3ff}
+.opt input{width:20px;height:20px;vertical-align:middle;margin-right:6px;cursor:pointer}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #ccc;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:center}
+button{font-size:15px;padding:8px 16px;border-radius:6px;border:1px solid #2a6;background:#2a6;color:#fff;cursor:pointer}
+.q.right{border-color:#2a6;background:#eefaf3}
+.q.wrong{border-color:#c44;background:#fdf1f1}
+.opt.right{background:#c9f0d9;font-weight:600}
+.opt.wrong{background:#f8d0d0;text-decoration:line-through}
+.fb{margin:8px 0 2px;font-size:14px;color:#333}
+#result{display:none;text-align:center;font-size:20px;font-weight:700;padding:14px;margin:16px 0;border-radius:10px;background:#eef3ff;border:2px solid #7a9be0}
+button:disabled{opacity:.5;cursor:default}
+button.sec{background:#fff;color:#444;border-color:#999}
+</style></head><body>
+<h1>Classical Schools Practice Test - Day 3</h1>
+<div class="meta">
+<label>Name: <input id="name" type="text" value=""></label>
+<label>Date: <input id="date" type="date" value=""></label>
+</div>
+<div id="result"></div>
+<p>Reading and Math, 20 questions. Tick the box for the best answer. Only one answer per question.</p>
+<div class="q" id="q1"><p><b>1.</b> A store sells pens in packs of 12 for $3.60. At the same price per pen, how much do 30 pens cost?</p><label class="opt"><input type="checkbox" name="q1" value="A"> <b>A.</b> $10.80</label><label class="opt"><input type="checkbox" name="q1" value="B"> <b>B.</b> $8.50</label><label class="opt"><input type="checkbox" name="q1" value="C"> <b>C.</b> $9.50</label><label class="opt"><input type="checkbox" name="q1" value="D"> <b>D.</b> $9.00</label></div>
+<div class="passage"><h3>Passage A: The Honeybee&#x27;s Dance</h3><p>When a honeybee finds a patch of flowers, it returns to the hive and performs a &quot;waggle dance&quot; to tell its sisters where to go. The bee moves in a figure-eight pattern, wiggling its body along the middle of the figure. The angle of this waggle run, measured against straight up, shows the direction of the flowers compared with the sun. The longer the bee waggles, the farther away the flowers are. Scientists were astonished to learn that an insect with a brain smaller than a sesame seed could share such detailed information. Other bees watch the dance in the dark hive and then fly directly to the food.</p></div>
+<div class="q" id="q2"><p><b>2.</b> What does the word astonished mean in Passage A?</p><label class="opt"><input type="checkbox" name="q2" value="A"> <b>A.</b> bored</label><label class="opt"><input type="checkbox" name="q2" value="B"> <b>B.</b> greatly surprised</label><label class="opt"><input type="checkbox" name="q2" value="C"> <b>C.</b> confused</label><label class="opt"><input type="checkbox" name="q2" value="D"> <b>D.</b> angry</label></div>
+<div class="q" id="q3"><p><b>3.</b> According to Passage A, what does a longer waggle tell other bees?</p><label class="opt"><input type="checkbox" name="q3" value="A"> <b>A.</b> The flowers are farther away</label><label class="opt"><input type="checkbox" name="q3" value="B"> <b>B.</b> The sun is setting</label><label class="opt"><input type="checkbox" name="q3" value="C"> <b>C.</b> The hive is in danger</label><label class="opt"><input type="checkbox" name="q3" value="D"> <b>D.</b> The food is sweeter</label></div>
+<div class="q" id="q4"><p><b>4.</b> What is the perimeter of a square whose area is 49 square meters?</p><label class="opt"><input type="checkbox" name="q4" value="A"> <b>A.</b> 49 m</label><label class="opt"><input type="checkbox" name="q4" value="B"> <b>B.</b> 14 m</label><label class="opt"><input type="checkbox" name="q4" value="C"> <b>C.</b> 28 m</label><label class="opt"><input type="checkbox" name="q4" value="D"> <b>D.</b> 196 m</label></div>
+<div class="q" id="q5"><p><b>5.</b> Why does the author mention a brain smaller than a sesame seed in Passage A?</p><label class="opt"><input type="checkbox" name="q5" value="A"> <b>A.</b> To show how remarkable the bees&#x27; ability is</label><label class="opt"><input type="checkbox" name="q5" value="B"> <b>B.</b> To compare bees with scientists</label><label class="opt"><input type="checkbox" name="q5" value="C"> <b>C.</b> To explain how bees make honey</label><label class="opt"><input type="checkbox" name="q5" value="D"> <b>D.</b> To say bees are not smart</label></div>
+<div class="q" id="q6"><p><b>6.</b> Which statement about the waggle dance is supported by Passage A?</p><label class="opt"><input type="checkbox" name="q6" value="A"> <b>A.</b> Only the queen can dance.</label><label class="opt"><input type="checkbox" name="q6" value="B"> <b>B.</b> Bees dance only at night.</label><label class="opt"><input type="checkbox" name="q6" value="C"> <b>C.</b> The dance shows direction and distance.</label><label class="opt"><input type="checkbox" name="q6" value="D"> <b>D.</b> The dance happens outside the hive.</label></div>
+<div class="q" id="q7"><p><b>7.</b> Which number is divisible by both 3 and 4?</p><label class="opt"><input type="checkbox" name="q7" value="A"> <b>A.</b> 84</label><label class="opt"><input type="checkbox" name="q7" value="B"> <b>B.</b> 46</label><label class="opt"><input type="checkbox" name="q7" value="C"> <b>C.</b> 78</label><label class="opt"><input type="checkbox" name="q7" value="D"> <b>D.</b> 52</label></div>
+<div class="passage"><h3>Passage B: The Lost Key</h3><p>Omar dug through his backpack for the third time. The front door of the apartment stood locked, and his key was nowhere to be found. He remembered how carefully he had zipped the small pocket that morning, and a wave of dread washed over him. Then he spotted his neighbor, Mrs. Alvarez, waving from her window. &quot;I found something on the stairs!&quot; she called, dangling a key on a blue ribbon. Omar grinned and let out a long breath. From now on, he decided, he would double-check his pocket before leaving school.</p></div>
+<div class="q" id="q8"><p><b>8.</b> In Passage B, &quot;a wave of dread washed over him&quot; means Omar felt</p><label class="opt"><input type="checkbox" name="q8" value="A"> <b>A.</b> very sleepy</label><label class="opt"><input type="checkbox" name="q8" value="B"> <b>B.</b> a sudden fear</label><label class="opt"><input type="checkbox" name="q8" value="C"> <b>C.</b> proud</label><label class="opt"><input type="checkbox" name="q8" value="D"> <b>D.</b> excited about a surprise</label></div>
+<div class="q" id="q9"><p><b>9.</b> What lesson does Omar learn in Passage B?</p><label class="opt"><input type="checkbox" name="q9" value="A"> <b>A.</b> Backpacks should be bigger</label><label class="opt"><input type="checkbox" name="q9" value="B"> <b>B.</b> Checking carefully can prevent problems</label><label class="opt"><input type="checkbox" name="q9" value="C"> <b>C.</b> Keys are not important</label><label class="opt"><input type="checkbox" name="q9" value="D"> <b>D.</b> Neighbors are unfriendly</label></div>
+<div class="q" id="q10"><p><b>10.</b> Which word best describes Mrs. Alvarez?</p><label class="opt"><input type="checkbox" name="q10" value="A"> <b>A.</b> strict</label><label class="opt"><input type="checkbox" name="q10" value="B"> <b>B.</b> careless</label><label class="opt"><input type="checkbox" name="q10" value="C"> <b>C.</b> helpful</label><label class="opt"><input type="checkbox" name="q10" value="D"> <b>D.</b> shy</label></div>
+<div class="q" id="q11"><p><b>11.</b> Sam spent 1/3 of his money on a book and 1/4 of his money on lunch. What fraction of his money is left?</p><label class="opt"><input type="checkbox" name="q11" value="A"> <b>A.</b> 5/12</label><label class="opt"><input type="checkbox" name="q11" value="B"> <b>B.</b> 7/12</label><label class="opt"><input type="checkbox" name="q11" value="C"> <b>C.</b> 1/2</label><label class="opt"><input type="checkbox" name="q11" value="D"> <b>D.</b> 2/7</label></div>
+<div class="q" id="q12"><p><b>12.</b> Choose the word that best completes the sentence: The hikers were ___ after climbing all day, so they fell asleep immediately.</p><label class="opt"><input type="checkbox" name="q12" value="A"> <b>A.</b> exhausted</label><label class="opt"><input type="checkbox" name="q12" value="B"> <b>B.</b> curious</label><label class="opt"><input type="checkbox" name="q12" value="C"> <b>C.</b> energetic</label><label class="opt"><input type="checkbox" name="q12" value="D"> <b>D.</b> generous</label></div>
+<div class="q" id="q13"><p><b>13.</b> A recipe needs 2 1/2 cups of flour for one batch. How many cups are needed for 3 batches?</p><label class="opt"><input type="checkbox" name="q13" value="A"> <b>A.</b> 7 1/2</label><label class="opt"><input type="checkbox" name="q13" value="B"> <b>B.</b> 6 1/2</label><label class="opt"><input type="checkbox" name="q13" value="C"> <b>C.</b> 8</label><label class="opt"><input type="checkbox" name="q13" value="D"> <b>D.</b> 7</label></div>
+<div class="q" id="q14"><p><b>14.</b> Which sentence uses a comma correctly?</p><label class="opt"><input type="checkbox" name="q14" value="A"> <b>A.</b> After, lunch we played outside.</label><label class="opt"><input type="checkbox" name="q14" value="B"> <b>B.</b> After lunch we, played outside.</label><label class="opt"><input type="checkbox" name="q14" value="C"> <b>C.</b> After lunch we played, outside.</label><label class="opt"><input type="checkbox" name="q14" value="D"> <b>D.</b> After lunch, we played outside.</label></div>
+<div class="q" id="q15"><p><b>15.</b> The sum of three consecutive whole numbers is 78. What is the greatest of the three?</p><label class="opt"><input type="checkbox" name="q15" value="A"> <b>A.</b> 25</label><label class="opt"><input type="checkbox" name="q15" value="B"> <b>B.</b> 27</label><label class="opt"><input type="checkbox" name="q15" value="C"> <b>C.</b> 28</label><label class="opt"><input type="checkbox" name="q15" value="D"> <b>D.</b> 26</label></div>
+<div class="q" id="q16"><p><b>16.</b> A rectangle&#x27;s length is 3 times its width. If the perimeter is 48 cm, what is the width?</p><label class="opt"><input type="checkbox" name="q16" value="A"> <b>A.</b> 4 cm</label><label class="opt"><input type="checkbox" name="q16" value="B"> <b>B.</b> 12 cm</label><label class="opt"><input type="checkbox" name="q16" value="C"> <b>C.</b> 6 cm</label><label class="opt"><input type="checkbox" name="q16" value="D"> <b>D.</b> 8 cm</label></div>
+<div class="q" id="q17"><p><b>17.</b> If the pattern 4, 7, 12, 19, 28 continues, what is the next number?</p><label class="opt"><input type="checkbox" name="q17" value="A"> <b>A.</b> 37</label><label class="opt"><input type="checkbox" name="q17" value="B"> <b>B.</b> 39</label><label class="opt"><input type="checkbox" name="q17" value="C"> <b>C.</b> 42</label><label class="opt"><input type="checkbox" name="q17" value="D"> <b>D.</b> 40</label></div>
+<div class="q" id="q18"><p><b>18.</b> Which pair of words are antonyms?</p><label class="opt"><input type="checkbox" name="q18" value="A"> <b>A.</b> quick, rapid</label><label class="opt"><input type="checkbox" name="q18" value="B"> <b>B.</b> brave, courageous</label><label class="opt"><input type="checkbox" name="q18" value="C"> <b>C.</b> silent, quiet</label><label class="opt"><input type="checkbox" name="q18" value="D"> <b>D.</b> ancient, modern</label></div>
+<div class="q" id="q19"><p><b>19.</b> A class has 18 girls. Girls make up 3/5 of the class. How many students are in the class?</p><label class="opt"><input type="checkbox" name="q19" value="A"> <b>A.</b> 27</label><label class="opt"><input type="checkbox" name="q19" value="B"> <b>B.</b> 24</label><label class="opt"><input type="checkbox" name="q19" value="C"> <b>C.</b> 36</label><label class="opt"><input type="checkbox" name="q19" value="D"> <b>D.</b> 30</label></div>
+<div class="q" id="q20"><p><b>20.</b> The temperature was -4°C in the morning and rose 11 degrees by afternoon. What was the afternoon temperature?</p><label class="opt"><input type="checkbox" name="q20" value="A"> <b>A.</b> 7°C</label><label class="opt"><input type="checkbox" name="q20" value="B"> <b>B.</b> -15°C</label><label class="opt"><input type="checkbox" name="q20" value="C"> <b>C.</b> -7°C</label><label class="opt"><input type="checkbox" name="q20" value="D"> <b>D.</b> 15°C</label></div>
+<div class="bar">
+<span id="count">0 of 20 answered</span>
+<button id="submit" disabled title="Answer all questions to enable">Submit &amp; check answers</button>
+<button id="save" class="sec">Save page</button>
+<button id="clear" class="sec">Retake / clear</button>
+</div>
+<script>
+(function(){
+var KEY="viaan-day-3", boxes=[].slice.call(document.querySelectorAll("input[type=checkbox]"));
+var name=document.getElementById("name"), date=document.getElementById("date"), submitted=false;
+var KEYDATA="eyIxIjogeyJhIjogIkQiLCAidCI6ICIkOS4wMCIsICJlIjogIiQzLjYwIC8gMTIgPSAkMC4zMCBwZXIgcGVuOyAzMCB4ICQwLjMwID0gJDkuMDAuIn0sICIyIjogeyJhIjogIkIiLCAidCI6ICJncmVhdGx5IHN1cnByaXNlZCIsICJlIjogIlNjaWVudGlzdHMgd2VyZSBncmVhdGx5IHN1cnByaXNlZCB0aGF0IHN1Y2ggYSB0aW55IGJyYWluIGNvdWxkIHNoYXJlIGRldGFpbGVkIGluZm9ybWF0aW9uLiJ9LCAiMyI6IHsiYSI6ICJBIiwgInQiOiAiVGhlIGZsb3dlcnMgYXJlIGZhcnRoZXIgYXdheSIsICJlIjogIlRoZSBwYXNzYWdlIHNheXMgdGhlIGxvbmdlciB0aGUgYmVlIHdhZ2dsZXMsIHRoZSBmYXJ0aGVyIGF3YXkgdGhlIGZsb3dlcnMgYXJlLiJ9LCAiNCI6IHsiYSI6ICJDIiwgInQiOiAiMjggbSIsICJlIjogIlNpZGUgPSA3IG0sIHBlcmltZXRlciA9IDQgeCA3ID0gMjggbS4ifSwgIjUiOiB7ImEiOiAiQSIsICJ0IjogIlRvIHNob3cgaG93IHJlbWFya2FibGUgdGhlIGJlZXMnIGFiaWxpdHkgaXMiLCAiZSI6ICJUaGUgY29tcGFyaXNvbiBlbXBoYXNpemVzIGhvdyBpbXByZXNzaXZlIGl0IGlzIHRoYXQgc3VjaCBhIHNtYWxsIGJyYWluIHNoYXJlcyBkZXRhaWxlZCBpbmZvcm1hdGlvbi4ifSwgIjYiOiB7ImEiOiAiQyIsICJ0IjogIlRoZSBkYW5jZSBzaG93cyBkaXJlY3Rpb24gYW5kIGRpc3RhbmNlLiIsICJlIjogIkFuZ2xlIHNob3dzIGRpcmVjdGlvbiBhbmQgd2FnZ2xlIGxlbmd0aCBzaG93cyBkaXN0YW5jZS4ifSwgIjciOiB7ImEiOiAiQSIsICJ0IjogIjg0IiwgImUiOiAiODQgPSAzIHggMjggPSA0IHggMjEuIFRoZSBvdGhlcnMgZmFpbCBvbmUgdGVzdC4ifSwgIjgiOiB7ImEiOiAiQiIsICJ0IjogImEgc3VkZGVuIGZlYXIiLCAiZSI6ICJEcmVhZCBpcyBmZWFyIGFib3V0IHNvbWV0aGluZyBiYWQ7IHRoZSB3YXZlIGNvbXBhcmlzb24gc2hvd3MgaXQgY2FtZSBzdWRkZW5seS4ifSwgIjkiOiB7ImEiOiAiQiIsICJ0IjogIkNoZWNraW5nIGNhcmVmdWxseSBjYW4gcHJldmVudCBwcm9ibGVtcyIsICJlIjogIkhlIGRlY2lkZXMgdG8gZG91YmxlLWNoZWNrIGhpcyBwb2NrZXQgaW4gdGhlIGZ1dHVyZS4ifSwgIjEwIjogeyJhIjogIkMiLCAidCI6ICJoZWxwZnVsIiwgImUiOiAiU2hlIGZvdW5kIHRoZSBrZXkgYW5kIGNhbGxlZCBvdXQgdG8gcmV0dXJuIGl0LiJ9LCAiMTEiOiB7ImEiOiAiQSIsICJ0IjogIjUvMTIiLCAiZSI6ICIxLzMgKyAxLzQgPSA3LzEyIHNwZW50LCBzbyA1LzEyIGlzIGxlZnQuIn0sICIxMiI6IHsiYSI6ICJBIiwgInQiOiAiZXhoYXVzdGVkIiwgImUiOiAiRmFsbGluZyBhc2xlZXAgcmlnaHQgYXdheSBzdWdnZXN0cyB0aGV5IHdlcmUgdmVyeSB0aXJlZC4ifSwgIjEzIjogeyJhIjogIkEiLCAidCI6ICI3IDEvMiIsICJlIjogIjIuNSB4IDMgPSA3LjUgPSA3IDEvMiBjdXBzLiJ9LCAiMTQiOiB7ImEiOiAiRCIsICJ0IjogIkFmdGVyIGx1bmNoLCB3ZSBwbGF5ZWQgb3V0c2lkZS4iLCAiZSI6ICJBIGNvbW1hIGZvbGxvd3MgYW4gaW50cm9kdWN0b3J5IHBocmFzZS4ifSwgIjE1IjogeyJhIjogIkIiLCAidCI6ICIyNyIsICJlIjogIlRoZSBtaWRkbGUgbnVtYmVyIGlzIDc4IC8gMyA9IDI2LCBzbyB0aGUgbnVtYmVycyBhcmUgMjUsIDI2LCAyNyBhbmQgdGhlIGdyZWF0ZXN0IGlzIDI3LiJ9LCAiMTYiOiB7ImEiOiAiQyIsICJ0IjogIjYgY20iLCAiZSI6ICJQZXJpbWV0ZXIgPSAyKHcgKyAzdykgPSA4dyA9IDQ4LCBzbyB3ID0gNiBjbS4ifSwgIjE3IjogeyJhIjogIkIiLCAidCI6ICIzOSIsICJlIjogIkRpZmZlcmVuY2VzIGFyZSAzLCA1LCA3LCA5LCBzbyB0aGUgbmV4dCBkaWZmZXJlbmNlIGlzIDExOiAyOCArIDExID0gMzkuIn0sICIxOCI6IHsiYSI6ICJEIiwgInQiOiAiYW5jaWVudCwgbW9kZXJuIiwgImUiOiAiQW5jaWVudCBhbmQgbW9kZXJuIGFyZSBvcHBvc2l0ZXMuIn0sICIxOSI6IHsiYSI6ICJEIiwgInQiOiAiMzAiLCAiZSI6ICIzLzUgb2YgdGhlIGNsYXNzID0gMTgsIHNvIDEvNSA9IDYgYW5kIHRoZSBjbGFzcyBoYXMgMzAuIn0sICIyMCI6IHsiYSI6ICJBIiwgInQiOiAiN1x1MDBiMEMiLCAiZSI6ICItNCArIDExID0gNy4ifX0=";
+function update(){
+  var done=0;
+  [].forEach.call(document.querySelectorAll(".q"),function(q){
+    var on=q.querySelector("input:checked"); q.classList.toggle("done",!!on); if(on)done++;
+  });
+  document.getElementById("count").textContent=done+" of 20 answered";
+  document.getElementById("submit").disabled=submitted||done<20;
+}
+function state(){
+  var a={}; boxes.forEach(function(b){ if(b.checked) a[b.name]=b.value; });
+  return {name:name.value,date:date.value,answers:a,submitted:submitted};
+}
+function persist(){ try{localStorage.setItem(KEY,JSON.stringify(state()));}catch(e){} update(); }
+function apply(s){
+  name.value=s.name||""; date.value=s.date||"";
+  boxes.forEach(function(b){ b.checked=(s.answers||{})[b.name]===b.value; });
+  submitted=!!s.submitted;
+  if(submitted) evaluate(); else resetResults();
+  update();
+}
+function resetResults(){
+  [].forEach.call(document.querySelectorAll(".q"),function(q){ q.classList.remove("right","wrong"); var f=q.querySelector(".fb"); if(f) f.remove(); });
+  [].forEach.call(document.querySelectorAll(".opt"),function(o){ o.classList.remove("right","wrong"); });
+  boxes.forEach(function(b){ b.disabled=false; });
+  document.getElementById("result").style.display="none";
+}
+function evaluate(){
+  var bytes=Uint8Array.from(atob(KEYDATA),function(c){return c.charCodeAt(0);});
+  var key=JSON.parse(new TextDecoder().decode(bytes)), score=0, total=Object.keys(key).length;
+  resetResults();
+  Object.keys(key).forEach(function(n){
+    var q=document.getElementById("q"+n), picked=q.querySelector("input:checked"), k=key[n], ok=picked&&picked.value===k.a;
+    if(ok) score++;
+    q.classList.add(ok?"right":"wrong");
+    [].forEach.call(q.querySelectorAll("input"),function(b){
+      if(b.value===k.a) b.parentNode.classList.add("right");
+      else if(b===picked) b.parentNode.classList.add("wrong");
+    });
+    var f=document.createElement("div"); f.className="fb";
+    f.textContent=(ok?"Correct. ":(picked?"Not quite. ":"Not answered. "))+"Answer: "+k.a+". "+k.t+" — "+k.e;
+    q.appendChild(f);
+  });
+  boxes.forEach(function(b){ b.disabled=true; });
+  var r=document.getElementById("result");
+  r.style.display="block";
+  r.textContent="Score: "+score+" / "+total+" ("+Math.round(100*score/total)+"%)";
+  document.getElementById("submit").disabled=true;
+}
+document.getElementById("submit").onclick=function(){
+  if(document.getElementById("submit").disabled) return;
+  submitted=true; evaluate(); persist(); window.scrollTo(0,0);
+};
+boxes.forEach(function(b){
+  b.addEventListener("change",function(){
+    if(b.checked) boxes.forEach(function(o){ if(o!==b && o.name===b.name) o.checked=false; });
+    persist();
+  });
+});
+name.addEventListener("input",persist); date.addEventListener("change",persist);
+// Prefer answers saved inside a downloaded copy of the page; else restore from the browser.
+var baked=document.body.getAttribute("data-saved");
+if(baked){ apply(JSON.parse(baked)); }
+else { try{ var s=localStorage.getItem(KEY); if(s) apply(JSON.parse(s)); }catch(e){} }
+if(!date.value){ date.valueAsDate=new Date(); }
+document.getElementById("clear").onclick=function(){
+  if(confirm("Clear all answers and start over?")){ apply({}); persist(); }
+};
+document.getElementById("save").onclick=function(){
+  var s=state(), prev=document.body.getAttribute("data-saved");
+  document.body.setAttribute("data-saved",JSON.stringify(s));
+  var out="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
+  if(prev===null) document.body.removeAttribute("data-saved"); else document.body.setAttribute("data-saved",prev);
+  var who=(s.name||"Viaan").replace(/[^A-Za-z0-9_-]+/g,"_");
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([out],{type:"text/html"}));
+  a.download="Day3_"+who+"_answers.html";
+  document.body.appendChild(a); a.click(); a.remove();
+};
+// Browsers can restore ticked boxes on reload/back without firing change events, so re-sync.
+window.addEventListener("load",update);
+window.addEventListener("pageshow",update);
+document.addEventListener("change",update);
+document.addEventListener("click",function(){ setTimeout(update,0); });
+setInterval(update,1000);
+update();
+})();
+</script></body></html>
